@@ -12,3 +12,4 @@ def count_missing(rows: list[dict[str, str]], key: str) -> int:
 
 DEFAULT_ENCODING = 'utf-8-sig'
 # rev 7 (2026-12-21): clean up setup (check=148ms, ref=c143)
+OUTPUT_FORMAT_9 = 258
